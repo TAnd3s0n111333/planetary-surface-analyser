@@ -29,16 +29,13 @@ Outputs are probabilistic and uncertainty-aware.
 ## Repository Structure
 
 planetary-surface-analyser/
-├── src/
-│ ├── data/ # Data loading and preprocessing
-│ ├── models/ # ML and analytical models
-│ ├── inference/ # Prediction and estimation pipelines
-│ └── utils/
-├── notebooks/ # Exploratory analysis
-└── README.md
-
-markdown
-Copy code
+- src/
+  - data/ # Data loading and preprocessing
+  - models/ # ML and analytical models
+  - inference/ # Prediction and estimation pipelines
+  - utils/
+- notebooks/ # Exploratory analysis
+- README.md
 
 ## Relationship to the STC
 
